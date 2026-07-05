@@ -1,0 +1,112 @@
+/* .main-text {
+    color: darkorange;
+}
+
+#text-in-p {
+    color: burlywood
+}
+
+div p b, div i {
+    color: brown;
+} */
+
+/* div, .name-class, #id, div p {
+
+} */
+
+/*.main-link {
+    color: firebrick;
+    text-decoration: none;
+}
+
+.main-link:hover {
+    color: blue;
+    text-decoration: overline;
+    text-decoration-color: black;
+    cursor: pointer;
+}
+
+.main-link:active {
+    text-decoration: line-through;
+}
+
+.main-link:visited {
+    color: gray;
+}
+
+input:required {
+    color: red;
+}
+
+input:focus {
+    color: goldenrod;
+}
+
+/* p.text {
+
+} */
+/*
+#some-id::after {
+    content: '123';
+    color: red;
+}
+
+#some-id::before {
+    content: '321';
+    color: red;
+}
+
+p::first-line {
+    color: green;
+}
+
+p:first-of-type { color: lightcoral;}*/
+
+#first {
+    /* background-color: burlywood;
+    background-image: url('https://www.shutterstock.com/image-photo/3d-minion-eyes-head-white-260nw-2630627599.jpg');
+    background-repeat: no-repeat;
+    background-position: center; */
+    background: burlywood url('https://www.shutterstock.com/image-photo/3d-minion-eyes-head-white-260nw-2630627599.jpg') no-repeat center center;
+    height: 500px;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+#second {
+    height: 1000px;
+    background-color: burlywood;
+}
+div {
+    background-color: darkseagreen;
+}
+
+.main-text1 {
+    color: darkgreen;
+    text-align: center;
+    font-size: 2em;
+    font-style: italic;
+    font-weight: bold;
+    font-family:'Franklin Gothic Medium';
+    text-transform: lowercase;
+    word-spacing: 10px;
+    letter-spacing: -3px;
+    line-height: 50px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+#block {
+    background: red;
+    height: 200px;
+    width: 200px;
+    border: 5px solid rgb(197, 194, 25);
+    border-radius: 15px 50%;
+    opacity: 0.9;
+    /* margin: 20px; */
+    padding: 30px;
+    display: block;
+}
